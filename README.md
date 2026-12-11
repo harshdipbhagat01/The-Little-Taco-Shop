@@ -1,4 +1,4 @@
-# Project Name (e.g., Element Web Project)
+# Project Name (Taco-Shop)
 
 A brief, one- or two-sentence description of what your website or web application does.
 
@@ -11,6 +11,29 @@ A brief, one- or two-sentence description of what your website or web applicatio
 * **HTML5** – Page structure and content
 * **CSS3** – Styling and layout
 * **JavaScript** – Interactivity and logic *(remove if not used)*
+
+# [Toco Shop]
+
+Welcome to **[Toco Shop]**, your trusted destination for [type of products/services, e.g., online food, shop]. We are dedicated to providing high-quality products and reliable customer service.
+
+## 🏪 About the Shop
+* **Established:** [Year, e.g., 2024]
+* **Location:** [At. Tekoda Ta. Ashti]
+* **Opening Hours:** [e.g., Monday – Saturday, 9:00 AM – 9:00 PM]
+* **Our Mission:** To deliver affordable, top-quality products and fast, friendly service to our local community.
+
+## 🛠️ Services We Provide
+* **Product Sales:** Wide range of [mention main categories, e.g., daily essentials, gadgets].
+* **Home Delivery:** Fast and safe doorstep delivery for local orders.
+* **Custom Orders:** Special requests and bulk ordering available on demand.
+* **Repair & Maintenance:** *(Remove if not applicable)* Quick troubleshooting, servicing, and repairs.
+* **Customer Support:** Dedicated assistance for returns, exchanges, and product inquiries.
+
+## 📞 Contact Information
+* **Phone / WhatsApp:** [+91 8975010357]
+* **Email:** [tocoshop234@example.com]
+* **Website:** [http://127.0.0.1:51210/index.html]
+
 
 ## 📂 Project Structure
 ```text
